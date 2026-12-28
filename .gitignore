@@ -1,0 +1,8 @@
+proyecto_gee.txt
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+.ipynb_checkpoints/
+*.tif
